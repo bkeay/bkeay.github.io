@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on All Things Data</title>
+    <link>https://bkeay.github.io/posts/</link>
+    <description>Recent content in Posts on All Things Data</description>
+    <generator>Hugo</generator>
+    <language>en-gb</language>
+    <lastBuildDate>Sun, 02 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://bkeay.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data Engineering    </title>
+      <link>https://bkeay.github.io/blog/data-engineering/</link>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://bkeay.github.io/blog/data-engineering/</guid>
+      <description>&lt;p&gt;As I come to the end of a contract I tend to start the process of looking around to see who specifically is hiring and what the current trends are in data projects, industries that seem to be recruiting.&lt;/p&gt;
+&lt;p&gt;When I first started working with data and databases, the role was more clearly defined as a Data Analyst or as a (SQL) Database Developer as mostly organisations stored their data in SQL Server DBs or Oracle DBs or similar. This has obviously changed over the years as other storage formats have become more viable.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft Fabric</title>
+      <link>https://bkeay.github.io/blog/microsoft-fabric/</link>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://bkeay.github.io/blog/microsoft-fabric/</guid>
+      <description>&lt;p&gt;For a few years now I have been working in &lt;a href=&#34;https://azure.microsoft.com/en-gb&#34;&gt;Azure&lt;/a&gt; using the various data resource types such as Data Factory, Data Lake, Azure Databricks and Synapse.&lt;/p&gt;
+&lt;p&gt;It seems like more and more organisations are now looking to implement &lt;a href=&#34;https://www.microsoft.com/en-gb/microsoft-fabric&#34;&gt;Microsoft Fabric&lt;/a&gt;, which takes all these separate resources and pulls them under the one banner making it easier to develop and maintain. The interface follows the existing &lt;a href=&#34;https://www.microsoft.com/en-gb/power-platform/products/power-bi&#34;&gt;Power BI&lt;/a&gt; setup with workspaces.&lt;/p&gt;
+&lt;p&gt;Fabric Notebooks are familiar for anyone who has used Azure Databricks, Pipelines are almost exactly the same as Data Factory and of course having Power BI in the same place makes it easier to hook up to data stored in the Fabric Lakehouse or Fabric SQL DB.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
